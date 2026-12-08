@@ -87,7 +87,7 @@ a { color: inherit; text-decoration: none; }
 .hero-content { max-width: 650px; }
 .hero h1 { font-size: clamp(3rem, 5vw, 4.8rem); line-height: 1.12; margin-bottom: 22px; }
 .accent-text { color: var(--forest-light); }
-.hero-description { color: var(--muted); max-width: 590px; font-size: .98rem; }
+.hero-description { color: var(--text); max-width: 590px; font-size: .98rem; }
 .hero-buttons { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px; }
 .hero-image { width: 100%; max-width: 440px; justify-self: end; }
 .hero-image img {
@@ -118,14 +118,14 @@ a { color: inherit; text-decoration: none; }
 /* PAGE HEADINGS */
 .section-heading { max-width: 720px; margin: 0 auto 55px; text-align: center; }
 .section-heading h1 { font-size: clamp(2.3rem, 4vw, 3.2rem); margin-bottom: 18px; }
-.section-heading > p:last-child { color: var(--muted); }
+.section-heading > p:last-child { color: var(--text); }
 
 /* ABOUT */
 .about-section { background: var(--sand); }
 .about-section > .section-heading { margin-bottom: 50px; }
 .about-intro { display: grid; grid-template-columns: 1.2fr .8fr; gap: 70px; align-items: start; }
 .about-text h2 { font-size: 1.8rem; margin-bottom: 20px; }
-.about-text p { color: var(--muted); }
+.about-text p { color: var(--text); }
 .education-card { background: var(--blue); padding: 35px; border-radius: 3px; }
 .education-item h3 {
     font-family: "DM Sans", sans-serif;
@@ -134,7 +134,7 @@ a { color: inherit; text-decoration: none; }
     margin-bottom: 8px;
 }
 .education-item p { color: var(--text); font-size: .9rem; margin-bottom: 4px; }
-.education-date { color: var(--muted) !important; font-size: .82rem !important; }
+.education-date { color: var(--text) !important; font-size: .82rem !important; }
 .education-divider { height: 1px; background: rgba(52, 73, 69, .2); margin: 25px 0; }
 .philosophy-section {
     margin-top: 85px;
@@ -165,8 +165,8 @@ a { color: inherit; text-decoration: none; }
     font-weight: 700;
     margin-bottom: 5px;
 }
-.experience-date { color: var(--muted); font-size: .82rem; font-style: italic; margin-bottom: 20px; }
-.experience-card > p:not(.project-type):not(.experience-number):not(.experience-date) { color: var(--muted); font-size: .9rem; }
+.experience-date { color: var(--text); font-size: .82rem; font-style: italic; margin-bottom: 20px; }
+.experience-card > p:not(.project-type):not(.experience-number):not(.experience-date) { color: var(--text); font-size: .9rem; }
 
 /* WORK / PROJECTS */
 .work-section { background: var(--sand); }
@@ -192,19 +192,19 @@ a { color: inherit; text-decoration: none; }
 .project-index { color: var(--forest); font-family: "DM Serif Display", serif; font-size: 2rem; }
 .project-content { display: flex; flex: 1; flex-direction: column; padding: 30px; }
 .project-content h2 { font-size: 1.65rem; line-height: 1.25; margin-bottom: 18px; }
-.project-content > p:not(.project-note) { color: var(--muted); font-size: .9rem; }
+.project-content > p:not(.project-note) { color: var(--text); font-size: .9rem; }
 .project-content h3 {
     font-family: "DM Sans", sans-serif;
     font-size: .9rem;
     font-weight: 700;
     margin: 12px 0 10px;
 }
-.project-content ul { padding-left: 19px; margin-bottom: 22px; color: var(--muted); font-size: .85rem; }
+.project-content ul { padding-left: 19px; margin-bottom: 22px; color: var(--text); font-size: .85rem; }
 .project-content li { margin-bottom: 7px; }
 .skills-list { margin: 0 0 18px; }
 .skills-list h4 { font-family: "DM Sans", sans-serif; font-size: .85rem; font-weight: 700; color: var(--forest); margin-bottom: 6px; }
-.skills-list p { color: var(--muted); font-size: .82rem; line-height: 1.7; margin: 0; }
-.project-note { color: var(--muted); font-size: .78rem; font-style: italic; margin: auto 0 15px; }
+.skills-list p { color: var(--text); font-size: .82rem; line-height: 1.7; margin: 0; }
+.project-note { color: var(--text); font-size: .78rem; font-style: italic; margin: auto 0 15px; }
 .project-link {
     display: inline-block;
     align-self: flex-start;
@@ -221,7 +221,7 @@ a { color: inherit; text-decoration: none; }
 .contact-section { background: var(--blue); text-align: center; display: grid; place-items: center; }
 .contact-content { max-width: 700px; margin: 0 auto; }
 .contact-content h1 { font-size: clamp(2.5rem, 4vw, 3.5rem); margin-bottom: 20px; }
-.contact-content > p:not(.eyebrow) { color: var(--muted); }
+.contact-content > p:not(.eyebrow) { color: var(--text); }
 .contact-details { display: flex; justify-content: center; flex-wrap: wrap; gap: 55px; margin: 40px 0; }
 .contact-item { display: flex; flex-direction: column; gap: 5px; }
 .contact-label { color: var(--forest-light); font-size: .7rem; font-weight: 700; letter-spacing: 2px; }
